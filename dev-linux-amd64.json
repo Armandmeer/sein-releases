@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.24. Verbeterde cloudweergave en bediening. Blader door het bewaarde klantlogboek.",
-  "SHA256": "2e341ed4fc7f1c186399b05d72c2e9604409aad5ccae89133460506b2e7a1aee",
-  "Signature": "a481dc46fabe2f38b93e11f990f5cb26ed0d160e7788bf42bddd41d49b03104618f57af09979febdd656d49af25a1104fea01d614da19d08915e1045f739dd0e",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.25. Vier logfilters, Cloud-logvenster en compacter installatieoverzicht.",
+  "SHA256": "98acefc6e5589a170f15b77c24ff37fd6b9768742cc3358f29009b65c8d8835f",
+  "Signature": "53decff5446d470c94de2ba0247205bf39d754ebb707a420d2faa87bc799be4b2deda48b52fca7f02274986f4d53d58599dd79b616a2497b469a93e2e9f00709",
   "Target": "linux-amd64",
-  "Version": "0.8.24"
+  "Version": "0.8.25"
 }
