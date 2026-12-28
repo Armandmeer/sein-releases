@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.26. Loginmeldingen, Pushover, Monitor-updates en locatie vernieuwen.",
-  "SHA256": "9fef657746b3b483d23b05febded6a78a86ca9bc06e3d3ec713a60ef7e76ecc3",
-  "Signature": "37af9b377fd3772ddb6e0729506e439e79a77a49a48b71d4fe1d57caed7c58f958eee8ec21d8ce507199799bfc874b51924d6afb51663d061009a6cee29c8005",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.27. Uitlijning Cloud Server. Monitor volgt het gezamenlijke versienummer.",
+  "SHA256": "4943af57370ed21104a73cf097648c414eac951f399be9967d2f96d0f768cbb8",
+  "Signature": "a183ae9062616e2aea10551b6e106db6339c5cf3e12c1a08c6c5aa9377cefc99c47646a39d0d50527630220072bf29682dcd68f107e12aaf69a9e24dd2e5350c",
   "Target": "linux-amd64",
-  "Version": "0.8.26"
+  "Version": "0.8.27"
 }
