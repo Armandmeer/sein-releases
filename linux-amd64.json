@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.23. Apparaten en Logboek per klant, ook zonder dashboardtoegang.",
-  "SHA256": "76a3a7d038fe7845669723dee1c4bdd383da5fab0a8638b45e5e6a28a36a08b3",
-  "Signature": "5d3c5b63b2d323c44307571a86d7171d75f96fc73f7d31b7da4c193e34fb3e53dc68a66b9dada93d6b05074efe604e005e6476643240b43ad695526ef420cf06",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.24. Verbeterde cloudweergave en bediening. Blader door het bewaarde klantlogboek.",
+  "SHA256": "2e341ed4fc7f1c186399b05d72c2e9604409aad5ccae89133460506b2e7a1aee",
+  "Signature": "a481dc46fabe2f38b93e11f990f5cb26ed0d160e7788bf42bddd41d49b03104618f57af09979febdd656d49af25a1104fea01d614da19d08915e1045f739dd0e",
   "Target": "linux-amd64",
-  "Version": "0.8.23"
+  "Version": "0.8.24"
 }
