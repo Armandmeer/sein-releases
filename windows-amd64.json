@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.21. Klantupdates, storingsdetails, logfilters en locatie.",
-  "SHA256": "72ca4cf337c9084e94b937524db6eada3e5ebcc95064506efa6cea415b0c7e12",
-  "Signature": "f8e2bc998895bf697bd3602a714240f49c08eddbd4b92d974850dcfc77dcd454d5f029fe4d1b153a3e5c75a48e4c7cf5b0a20e4dab695a6e2032d8af1dea7e03",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.22. Toelichting op dashboardrechten en storingsdetails.",
+  "SHA256": "19c50f1aeb4101d34aef6091ccd8828a29687d9dd11ecc189774bf389f0b61af",
+  "Signature": "2246b5d6de61ae403ca3a4456d844f4f3e7cb2a3ebb8b0f330701a9cd2507fa69d12c97b1310d216fb11a8872ca610081573c4c64fea032499c8fe459d86ac08",
   "Target": "windows-amd64",
-  "Version": "0.8.21"
+  "Version": "0.8.22"
 }
