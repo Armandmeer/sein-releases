@@ -1,1 +1,7 @@
-{"SHA256": "1f6e72df51106d8d2c9b20a5e588f50cba5be72dd33f9d5741e4cf5ab1ade86f", "Signature": "7bba492644487115ea0f0bf91967019504a9d0c19c8597f9fa284a937ee3e5efa7ee42d8505fa72814cd6929d9055490a3db2691ca2d7b5e288c1c0bced91209", "Target": "windows-amd64", "Version": "0.8.17", "Notes": "Pulse Monitor met Pulse Cloud, statusrapportage en centraal updaterecht na koppeling."}
+{
+  "Notes": "Pulse Monitor 0.8.18 met automatische cloudregistratie, installatiegoedkeuring en nieuwe publieke updatesleutel.",
+  "SHA256": "d2420900de61d167d4289e282bd612d524a3b1de179c29c7cab6a2f9b8e518f3",
+  "Signature": "c09a568f1864d67a6fd38440072ce565d38cb7908c6a9c612d1dd118867448057bc79d45b8511aab4c171f9e15ff88cba4287aa349fd03392214178ac87a490e",
+  "Target": "windows-amd64",
+  "Version": "0.8.18"
+}

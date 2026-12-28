@@ -1,1 +1,7 @@
-{"SHA256": "a52a670364c4a08454ac9796131ffef1e1c5067430f5407458df87a6d3c48c7c", "Signature": "c78f5b92146b5b36075a5d63fe261419271a823f807a917cef69302fc0d4abcabee2890d6acac409cc138c6a87d77e82337d5d253caa4dcd9dccb927133e0208", "Target": "linux-amd64", "Version": "0.8.17", "Notes": "Pulse Monitor met Pulse Cloud, statusrapportage en centraal updaterecht na koppeling."}
+{
+  "Notes": "Pulse Monitor 0.8.18 met automatische cloudregistratie, installatiegoedkeuring en nieuwe publieke updatesleutel.",
+  "SHA256": "c5e215ca571b4ac8c1af5ff9b3366a5d447f5958b55b4beb1aa14ae83e23a86f",
+  "Signature": "784de5f15523b26ab2d8da6e5c279dd2b4a400aba45f94c6dd8ed2e526b44aef5bb750a08e5d433c93a3445de5d03809b911cc0f9b869869d3a30bc1788be60c",
+  "Target": "linux-amd64",
+  "Version": "0.8.18"
+}
