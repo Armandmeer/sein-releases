@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.1.4. Zes cloudrechten. Dashboardtoegang en installatiestatus zijn onafhankelijk. Controleer samengevoegde rechten lokaal.",
-  "SHA256": "dacdb0a21dccbd2913e0b6d8f167f1939c2b0b59267261d6ff698c5d606bc150",
-  "Signature": "e63e8b0d1d30291c19bbfe8d413737a233ce98cf86d4efdb4610ba02e6255988074942db647574d0e8d2682fd95a32f31e3d38639d3487e792bc1e0757796807",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.21. Klantupdates, storingsdetails, logfilters en locatie.",
+  "SHA256": "72ca4cf337c9084e94b937524db6eada3e5ebcc95064506efa6cea415b0c7e12",
+  "Signature": "f8e2bc998895bf697bd3602a714240f49c08eddbd4b92d974850dcfc77dcd454d5f029fe4d1b153a3e5c75a48e4c7cf5b0a20e4dab695a6e2032d8af1dea7e03",
   "Target": "windows-amd64",
-  "Version": "0.8.20"
+  "Version": "0.8.21"
 }
