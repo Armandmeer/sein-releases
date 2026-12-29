@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.30. Gebundelde meldingen en herkenning van herstarts.",
-  "SHA256": "12a1606249db6cedcc37bc9704c7560dbb131e860ac02992a724960dd8252011",
-  "Signature": "061178c4175c9212a10d05f38fa559efbedd323d8ecd5a24499e133464e7fd3b6cf9810d7b0a639193b1b24fa226c5c9fe9fad1d0650e7d5149b1417f73d7006",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.31. Statussymbolen en gescheiden lokale aanmeldingen.",
+  "SHA256": "8174c4a23b17756fa82f740f58a9d78c5ea8635d1e73337e2e2a004f3f4063ba",
+  "Signature": "5d374fbf1b377e0c5eb7b01f8fb1b8b26ab98de3ebd636c8f97ad62aa2e8274705d3eba8e9a399a7c41228d8080add43d8e80918fda1e44f50e99e5cfc465801",
   "Target": "windows-amd64",
-  "Version": "0.8.30"
+  "Version": "0.8.31"
 }
