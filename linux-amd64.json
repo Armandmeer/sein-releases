@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.29. Cloud beheert de bereikbaarheid per klant. Monitor bepaalt alleen het meldinterval.",
-  "SHA256": "8af74d07cba4aefcbe8322e193f7a54a958ec60972b9493018a213a66471b34f",
-  "Signature": "29daa2684c4d6417d6498eff366833c46ed7cb7c003a85af628fc2117bae5a883ac80aaf8908cc79f450359b85eacf55288013c1ff08349c72fc2d6e9c6b1e0a",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.30. Gebundelde meldingen en herkenning van herstarts.",
+  "SHA256": "8dbab1043ec3d874b05e8140b65a4648f5c3e93ea411fd5e9b44455d5dd22485",
+  "Signature": "3eb3ee7e1ee15404bc3e8123bfdc6e5f6f7f040d2800a359230d02fa049ed0c959f41761fa060185e7d6f458f108bd3dada88b5aaa0c666bc70cacddd3828105",
   "Target": "linux-amd64",
-  "Version": "0.8.29"
+  "Version": "0.8.30"
 }
