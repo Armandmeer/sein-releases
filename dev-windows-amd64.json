@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.34. Afmelden en meldingsregels voor de cloudverbinding.",
-  "SHA256": "6c4dc9d7b7d764d44488bb46c1824390ee1b3304cb882d660f1850ee265319aa",
-  "Signature": "5058daa3232a9bc3c6285b67e510cb4046dc199240e270531bbd8667b32a9ed0ee388d119edd4c49acc283159baf029c5ee45c9570f4a9c67fa380cda469db02",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.35. De cloudserver bepaalt het updatekanaal. Bij centraal beheer vervallen periodieke lokale controles.",
+  "SHA256": "ab407718373676c16b434ee9f09e832cf5d296a0979b509cdee7e4a6c48749f9",
+  "Signature": "f0f0df58f08265f2b3ea530c11e610e25d148916de180b3f9e06f974cde9fa5a6a53805732a8bad2fce412e624116ad8fa0c3b81c4be16a8e93952e746f6ee0f",
   "Target": "windows-amd64",
-  "Version": "0.8.34"
+  "Version": "0.8.35"
 }
