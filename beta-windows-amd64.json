@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.36. Cloud \u0026 Update, netwerkstatus en opstartvertraging voor KNX-temperatuurmetingen.",
-  "SHA256": "f86c85479da4ff219e35ac645d94ba6dacad6ad6b7f9c9420c3e4ab7624ebede",
-  "Signature": "968eedde6197d3b475f32edb761c155476aed26f77ccde5761f589759a3a08ee2b2a52a6cf3c642c8aba6c3674ca623ac4c5c0abab9bebc0932431a6f8179c0a",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.37. Accountbevestiging, logboekopslag en de volgende updatecontrole.",
+  "SHA256": "e8b3ec3ad5ea10498a878b2c0653d4ff51c5f3d0cdcaebfc7ace3d26a9d6e4b8",
+  "Signature": "5d46ccee23d6c21ba32dac1c3e3fc4db199f518f809044997129303697186d49dd4eb6c8c79b1629f49be2fcfcf11c1545cea13d858d34d47da95f277450c209",
   "Target": "windows-amd64",
-  "Version": "0.8.36"
+  "Version": "0.8.37"
 }
