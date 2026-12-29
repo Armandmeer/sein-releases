@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.28. Offline meldingen en selectie van klantupdates. Monitor volgt het gezamenlijke versienummer.",
-  "SHA256": "b5bff3dec36e577e6f1b5934d7c64fc65553d40b0d647dac1b93b643dd7174cf",
-  "Signature": "7941870510430508423bfba9e2a96c564893140da13ed964b9d0d3fdf7ef88e4c8faf9c97d354f4503277d1b529b200c1ef4df3fed19e863bf9e8189a43bd007",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.29. Cloud beheert de bereikbaarheid per klant. Monitor bepaalt alleen het meldinterval.",
+  "SHA256": "8af74d07cba4aefcbe8322e193f7a54a958ec60972b9493018a213a66471b34f",
+  "Signature": "29daa2684c4d6417d6498eff366833c46ed7cb7c003a85af628fc2117bae5a883ac80aaf8908cc79f450359b85eacf55288013c1ff08349c72fc2d6e9c6b1e0a",
   "Target": "linux-amd64",
-  "Version": "0.8.28"
+  "Version": "0.8.29"
 }
