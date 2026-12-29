@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.31. Statussymbolen en gescheiden lokale aanmeldingen.",
-  "SHA256": "e531f095c62dd28067d8450aaf10ecf5b2ecaa7f8e87ac6b1be69ea465582172",
-  "Signature": "be26ebb3f07ebb3240e39603be52087d52005056a93e7252c799149bf8d93b3fe2453c7598363547e663d566d040f18cf0c550e4422217ddbe2158f1491a3607",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.32. Cloudstatus, serverlocatie en kortere uitleg bij de rechten.",
+  "SHA256": "6ddd1e7e720db17996aa4783f1bf5e9219214a12d88cb025c15a069c4a77cc3e",
+  "Signature": "afbe1b9f92bcb8baac5757f31a971445431736a179429c7fe0e488bf6d31dde7e77d1308758d7fcb251217f604ef144972fcab398347dae7a6b0097f90189409",
   "Target": "linux-amd64",
-  "Version": "0.8.31"
+  "Version": "0.8.32"
 }
