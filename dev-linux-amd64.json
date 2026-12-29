@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.32. Cloudstatus, serverlocatie en kortere uitleg bij de rechten.",
-  "SHA256": "6ddd1e7e720db17996aa4783f1bf5e9219214a12d88cb025c15a069c4a77cc3e",
-  "Signature": "afbe1b9f92bcb8baac5757f31a971445431736a179429c7fe0e488bf6d31dde7e77d1308758d7fcb251217f604ef144972fcab398347dae7a6b0097f90189409",
+  "Notes": "Herstelt een leeg apparaatoverzicht en onterechte offlinemelding in 0.8.32.",
+  "SHA256": "f4ca837255823ff30afc9f47958d5c52163b3f8bcce4ed804c8b4a711fb9e298",
+  "Signature": "b143a9748db5c8917fe98d91507abb02745ffe4dd18c1a88e204b908982e223201ed770ef62209179bb7cc8c528e6d4f49b63ec642e623f1cee45138410a7203",
   "Target": "linux-amd64",
-  "Version": "0.8.32"
+  "Version": "0.8.33"
 }
