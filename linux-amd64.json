@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.35. De cloudserver bepaalt het updatekanaal. Bij centraal beheer vervallen periodieke lokale controles.",
-  "SHA256": "69d9e7696108b4c9fd4338bedf9c61341628186644739e9cac2e3899eed7ee99",
-  "Signature": "f176f583af3106b7c0fccefc090de9e15f94c3e34c9707f1c780a92c3eff337a14dbde201bc65c730250da35de56d43fa14d75269558312c24e400ff2005350c",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.36. Cloud \u0026 Update, netwerkstatus en opstartvertraging voor KNX-temperatuurmetingen.",
+  "SHA256": "1c819127951693223da8586aa7489cef2ba86bf820031379f29846456fdd8b4a",
+  "Signature": "e224fbe63ae80be384bd592cdd17ee7a1c950bd606a2fe0d671de6b634e6bf7410bf0bbf1fa72cad7cf67555ba21226668d020a61f7b0300685080cd76c6ee0b",
   "Target": "linux-amd64",
-  "Version": "0.8.35"
+  "Version": "0.8.36"
 }
