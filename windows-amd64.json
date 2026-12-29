@@ -1,7 +1,7 @@
 {
-  "Notes": "Herstelt een leeg apparaatoverzicht en onterechte offlinemelding in 0.8.32.",
-  "SHA256": "c08680cb0515a78b5bbeea890d69733a5e3c1feef68bc59297346679d58eac1c",
-  "Signature": "7d56e8b40ac0e52bf6c3e63cbc7ebf80ef5f7f81a5433cc827dde5ae7a26f8865b387894eab5adef8d59ef455aef44e711175ff241c6a8413bbeb040965f2c01",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.34. Afmelden en meldingsregels voor de cloudverbinding.",
+  "SHA256": "6c4dc9d7b7d764d44488bb46c1824390ee1b3304cb882d660f1850ee265319aa",
+  "Signature": "5058daa3232a9bc3c6285b67e510cb4046dc199240e270531bbd8667b32a9ed0ee388d119edd4c49acc283159baf029c5ee45c9570f4a9c67fa380cda469db02",
   "Target": "windows-amd64",
-  "Version": "0.8.33"
+  "Version": "0.8.34"
 }
