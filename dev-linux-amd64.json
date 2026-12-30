@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.40. Compacte kaarten in twee kolommen op iPhone.",
-  "SHA256": "4b0c4136b9e7308f36a1de859bb02c533e2f0a88256f41f549683439f54d9aa5",
-  "Signature": "41d67f13526f1836ffa40f63c31728068c22c0f4e6df862b0a885fe28fe3c09e8e24ca81df7e2a4153067e4315700a0a2b4cf54bb3b6cb4f6b0a25b024ac5003",
+  "Notes": "Pulse ControlUI met gedeeld KNX-dashboard.",
+  "SHA256": "4892efc20e0afe430431f4daf2a7841ef9bf8adabb441b7436ec07046e87375a",
+  "Signature": "02d921cee01776b909b49b6011616e66bb49a2626c01bb330269303b6cd98246f6bba114b32e50b6c47c800518c37a4fbb527450db1695e8d40ce3818aa50c0f",
   "Target": "linux-amd64",
-  "Version": "0.8.40"
+  "Version": "0.8.41"
 }
