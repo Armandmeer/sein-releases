@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.39. Mobiele weergave voor iPhone met menu rechtsboven.",
-  "SHA256": "b6f480574d6dcd6616d0a123eed9db0501ccdf5bdd2e2ee8e5e218098bb4e92d",
-  "Signature": "4e4097916686fd853449b8759c6d808f3cd459c570290c3c759b559126b85de49c47a43686310aa38472c993adf2659f456ef998b5c2627bba7dbc4041c20f06",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.40. Compacte kaarten in twee kolommen op iPhone.",
+  "SHA256": "7608ec5a7531a3c370425cbb886d2340003c16e46fd675fb195940301a31427a",
+  "Signature": "a4b36cb7c523e139db834323c581a536da31adc906624faaa1076d352e56bd79e914a775c38468851a5c1f7c4ae3a2ec34b4276d01afb86ec3584f3ecf451c08",
   "Target": "windows-amd64",
-  "Version": "0.8.39"
+  "Version": "0.8.40"
 }
