@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.37. Accountbevestiging, logboekopslag en de volgende updatecontrole.",
-  "SHA256": "e8b3ec3ad5ea10498a878b2c0653d4ff51c5f3d0cdcaebfc7ace3d26a9d6e4b8",
-  "Signature": "5d46ccee23d6c21ba32dac1c3e3fc4db199f518f809044997129303697186d49dd4eb6c8c79b1629f49be2fcfcf11c1545cea13d858d34d47da95f277450c209",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.39. Mobiele weergave voor iPhone met menu rechtsboven.",
+  "SHA256": "b6f480574d6dcd6616d0a123eed9db0501ccdf5bdd2e2ee8e5e218098bb4e92d",
+  "Signature": "4e4097916686fd853449b8759c6d808f3cd459c570290c3c759b559126b85de49c47a43686310aa38472c993adf2659f456ef998b5c2627bba7dbc4041c20f06",
   "Target": "windows-amd64",
-  "Version": "0.8.37"
+  "Version": "0.8.39"
 }
