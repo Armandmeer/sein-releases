@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.49. Pulse Control met tv-bediening, webOS-iconen en KNX/IP-interfaces.",
-  "SHA256": "3929853bebd34d22f246994e5c6041f3807e84cf0ab816c97c7ab0633e7d1375",
-  "Signature": "2bf8137a2ccbc4245a5c06f0aed0c83902b58945a45379979d4ec6c6105b45df4fb33678f9e25c8a84d15c3025742da732a4319bcf57e8b82d31f9f1cf16e60b",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.50. Pulse Control met thermostaatkaart en originele webOS-iconen via HTTPS.",
+  "SHA256": "7bbf3a76494c323595113f2c78bac384b660c07bd868727d26dec035058709b3",
+  "Signature": "e9499fffcf07cd8b16e4b844e19cbae5f61613f4f3689f78d79827828e0cdf4995e30eada51ac156dfd487cb019e858124ed5eb4d60d6b23da76fb2223056f0c",
   "Target": "linux-amd64",
-  "Version": "0.8.49"
+  "Version": "0.8.50"
 }
