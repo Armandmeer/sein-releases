@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.47. Pulse Control met tv-afstandsbediening, RGB, appkeuze en compacte instellingen.",
-  "SHA256": "608eb90dd086605a7783e829548552961096c92498af0c94b731d50756f1641f",
-  "Signature": "934559659155e041c5ccf0a41a6d38d53faa8503518417d216323462920f8662f4c005a51d28231f6b52d1b31c321b4dc9291b8138dcad162bccf8e861a0620d",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.48. Pulse Control met app-logos en geintegreerde apparaatinstellingen.",
+  "SHA256": "67936c056182a03433646f3536e74307994dac786f22f6fb8528e8c6eadffc9e",
+  "Signature": "8510f970a13ee5a9dab676ea1608f08281987cef58dad84362b61a497f2b327609162a1e6d9a9d41427090574822299c793bdef89e2de7637fc9f64816cf7a07",
   "Target": "windows-amd64",
-  "Version": "0.8.47"
+  "Version": "0.8.48"
 }
