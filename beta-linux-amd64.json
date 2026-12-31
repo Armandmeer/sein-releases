@@ -1,7 +1,7 @@
 {
-  "Notes": "Pulse ControlUI met gedeeld KNX-dashboard.",
-  "SHA256": "4892efc20e0afe430431f4daf2a7841ef9bf8adabb441b7436ec07046e87375a",
-  "Signature": "02d921cee01776b909b49b6011616e66bb49a2626c01bb330269303b6cd98246f6bba114b32e50b6c47c800518c37a4fbb527450db1695e8d40ce3818aa50c0f",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.42. Pulse Control met verdiepingen, KNX-bediening en optioneel beheer op afstand.",
+  "SHA256": "3b3d2d41153c614fca3a0ab15aa405ce4cfa12c7dc4b61181f80fc88f93e787d",
+  "Signature": "a29de35a8c04b5505ee2abd64ff3ff66b9d8e05fb4c42190b00dee0d005e474998754e1e51413308bab5f3bb0ae4f2304c7ad0a0037a0a92da6a5230fa14420f",
   "Target": "linux-amd64",
-  "Version": "0.8.41"
+  "Version": "0.8.42"
 }
