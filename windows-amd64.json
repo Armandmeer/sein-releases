@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.42. Pulse Control met verdiepingen, KNX-bediening en optioneel beheer op afstand.",
-  "SHA256": "fa7847ff1b5eac33e4043ff06c054088a744469a49e2e38b48ebc931ccc11248",
-  "Signature": "ebbdfe0825fa663f959de8c7d346baadc209f8b81367518f2163d75677c539369d2a064c012e9733bc227a155c8bf0b36cb50de535f47712c1bda06acb5bee0b",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.43. Toegang per account en installatie, gedeelde instellingen en appkeuze.",
+  "SHA256": "c73ab5b9cdafc230a8c9950e6f08eacb720eb2a99e83f87af88e6b0313493576",
+  "Signature": "fd03a96a0fa1f84a999411805ac9f5da923bc6fa9a75986250cb799f5d9ee12b6592ad0d1c183f8f9afb0534540cdbcc2519558945a58fd3941328c342a1230a",
   "Target": "windows-amd64",
-  "Version": "0.8.42"
+  "Version": "0.8.43"
 }
