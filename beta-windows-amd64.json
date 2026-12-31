@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.52. Pulse Control met breder overzicht en aparte klimaatsectie.",
-  "SHA256": "6a99020977790dbdd00b8d59f421c08469217ed70a652b772bbef23873c44dd9",
-  "Signature": "52e9b9cb3c8a81669e919270d29665beb5f928352c7bf82ffabcff3e650ed89d9637e0d56047e3dba14295b389f4e8e8db7a46c316112f4c828190073c0cbe0d",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.53. Pulse Control met instelbare volgorde en Overzicht onder Overige.",
+  "SHA256": "07ba31bb2fdd2873970bc112ef2448fe4d3bf74e9bceddc7cf5ac9f4f05c18c2",
+  "Signature": "32d3ae66f517bcdc48854a6b2264d5281a1484e46050116ac072cacc014e0e979f29c840324ea1c9734d25194165f83269c2a99362bd1d790810fc1713ccc100",
   "Target": "windows-amd64",
-  "Version": "0.8.52"
+  "Version": "0.8.53"
 }
