@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.45. LG webOS-bediening en RGBW met warmwit, dimmen en ronde presets.",
-  "SHA256": "92884115640ee170e250489d6e8ce967bc6cec55c7707b5ef2e9c9012433d9d6",
-  "Signature": "a3abbc61cf61708bdf50befca8dcce28fb7f481ed407adbaa468993338131f3cabfa32a30c8739e9e50ecd59c7928e45ef3ff8101f2bae341a445a784816960a",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.46. Pulse Control met tv-afstandsbediening, RGB, appkeuze en compacte instellingen.",
+  "SHA256": "b7dd7fe88d8725c3339cabae67de46657d36dd9bc89729cec9dbe985ce88988c",
+  "Signature": "ebb4959d67d5a59c7d3cce8d2c20cbb1fcd0d3ec5770590f1ab8c32bbbbd1f3513c4717e676f42f66208e66da0a4363e8f5becd43aa92b72f9eef83ed91e9a09",
   "Target": "windows-amd64",
-  "Version": "0.8.45"
+  "Version": "0.8.46"
 }
