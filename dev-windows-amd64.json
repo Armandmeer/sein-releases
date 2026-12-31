@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.48. Pulse Control met app-logos en geintegreerde apparaatinstellingen.",
-  "SHA256": "67936c056182a03433646f3536e74307994dac786f22f6fb8528e8c6eadffc9e",
-  "Signature": "8510f970a13ee5a9dab676ea1608f08281987cef58dad84362b61a497f2b327609162a1e6d9a9d41427090574822299c793bdef89e2de7637fc9f64816cf7a07",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.49. Pulse Control met tv-bediening, webOS-iconen en KNX/IP-interfaces.",
+  "SHA256": "3c60b705e097ea0741aa7bab33b51421f180c65647ede5cb89f9d4ac3f8438f8",
+  "Signature": "3dce8c7aa92654000c242a928b9728cc685de730cc021baecbaaf9cfc2b3c134571b5853df3c9b2efbcddebec343ca50570c68299845faba51584010ae6b6f0b",
   "Target": "windows-amd64",
-  "Version": "0.8.48"
+  "Version": "0.8.49"
 }
