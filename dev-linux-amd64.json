@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.50. Pulse Control met thermostaatkaart en originele webOS-iconen via HTTPS.",
-  "SHA256": "7bbf3a76494c323595113f2c78bac384b660c07bd868727d26dec035058709b3",
-  "Signature": "e9499fffcf07cd8b16e4b844e19cbae5f61613f4f3689f78d79827828e0cdf4995e30eada51ac156dfd487cb019e858124ed5eb4d60d6b23da76fb2223056f0c",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.51. Pulse Control met compacte thermostaat met uitklapbare bediening.",
+  "SHA256": "afcc011c65bd24554d85215608d9dac7c5c4e4674700ddd6c9048413616a6199",
+  "Signature": "2229a6ea4af92ac4b8a861960131746ca35b3aa2ab0146e33e1bc267e0a2ff81e6d1b4e0577186374271db6baf08412e5eea25115e68835931e911e7c702d003",
   "Target": "linux-amd64",
-  "Version": "0.8.50"
+  "Version": "0.8.51"
 }
