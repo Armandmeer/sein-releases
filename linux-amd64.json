@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.43. Toegang per account en installatie, gedeelde instellingen en appkeuze.",
-  "SHA256": "107aa6cf53b9ea4975e2268209349d2752939a4cb17032e2433747ec4e3e007e",
-  "Signature": "09ca38ba0d590911ca93c59953bf005e4a2a3569bc3a77a6ccf442ad0c3645a198defe068ed28cd981e220fef3ccc39bf719f4194a8ac6a617365e52ab8dc70e",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.44. Pulse Control met eigen vensters, RGBW-kleurbalk en kleurpresets.",
+  "SHA256": "73e0b70adcc727d7c9e02a3f431c4be4bfe6ebdcc7d94feba8c9b9916e12ec1b",
+  "Signature": "79ff4cd3f9c8b7aeac4c50e3170cfa99657bf758eaeee9d938bbdb0a2ef67d3f6edb83644586517a4fae617466aa0e9dd91c7418a5508abbd71538fd03f7b409",
   "Target": "linux-amd64",
-  "Version": "0.8.43"
+  "Version": "0.8.44"
 }
