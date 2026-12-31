@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.44. Pulse Control met eigen vensters, RGBW-kleurbalk en kleurpresets.",
-  "SHA256": "dcd3f36a50ebf31e9b656dbec45a8e90c17c154bf85c65c82b588969fd588792",
-  "Signature": "871a20509ce618b172df5e57332e9c50f21b4cf71c6276623e6edfba09a22bff4be129ef315dbbb0094efad38f62daa549ae37b746a1de09378c1ddb73083a04",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.45. LG webOS-bediening en RGBW met warmwit, dimmen en ronde presets.",
+  "SHA256": "92884115640ee170e250489d6e8ce967bc6cec55c7707b5ef2e9c9012433d9d6",
+  "Signature": "a3abbc61cf61708bdf50befca8dcce28fb7f481ed407adbaa468993338131f3cabfa32a30c8739e9e50ecd59c7928e45ef3ff8101f2bae341a445a784816960a",
   "Target": "windows-amd64",
-  "Version": "0.8.44"
+  "Version": "0.8.45"
 }
