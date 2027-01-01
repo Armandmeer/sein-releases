@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.60. Pulse Control met compacte thermostaat, ruimtevolgorde, RGB en vernieuwde aanmelding.",
-  "SHA256": "daa3bc9b5065d713f0fcf9cafd6bd9dd1d3b9fb1f6a229863cf1fc9674448f8f",
-  "Signature": "8b6926b9ba83ca17f8bd08e59805d7e1d312eb769745610452a1b98f3348549a6a0544ead0a025da267947aca685c8795779b1bf6407fbc971fb84d02388f30c",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.61. Pulse Control met inlogvensters, toepassingstoegang en beheer op afstand.",
+  "SHA256": "6e6b3cb5db6021d3300f8554c5f8fb110e800327edef2df65fc1f2787826b512",
+  "Signature": "2e92fe5c8bba5afb4b813b9d2de393eb082c5660327b61926fa0f1036b73984bc299928fb322990fcece5e122543b40a0ec1e99b578b9d27856c62c7b380b508",
   "Target": "windows-amd64",
-  "Version": "0.8.60"
+  "Version": "0.8.61"
 }
