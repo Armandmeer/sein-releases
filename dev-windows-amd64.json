@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.53. Pulse Control met instelbare volgorde en Overzicht onder Overige.",
-  "SHA256": "07ba31bb2fdd2873970bc112ef2448fe4d3bf74e9bceddc7cf5ac9f4f05c18c2",
-  "Signature": "32d3ae66f517bcdc48854a6b2264d5281a1484e46050116ac072cacc014e0e979f29c840324ea1c9734d25194165f83269c2a99362bd1d790810fc1713ccc100",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.54. Pulse Control met verslepen, KNX/IP, dimmers en LG-afstandsbediening.",
+  "SHA256": "6e9a5d33ffae91e0eed01fd9d131104bb4481e9fa638ecbf1581d4aeee58b2f0",
+  "Signature": "84421709077315ed052b5a670685375e9deb4459440f46cefe02d90d352a3919eec1c3339218a924386b1a6d32073579145ccf0273f47db026837be54b77f004",
   "Target": "windows-amd64",
-  "Version": "0.8.53"
+  "Version": "0.8.54"
 }
