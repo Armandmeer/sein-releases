@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.56. Pulse Control met actieve ruimten in de navigatie.",
-  "SHA256": "bbb4f59bebae3e3aafb16c52944aced9d6ee4aef6c12441cbf523621b529972c",
-  "Signature": "aeef6dfa517613bb8e65d465c8285000dca44cf2b6704df7d6c99e896356c53d9fd5c18a637917942dc21198d8d97ebe3f3ec388948e62bb48be9b164a960b03",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.57. Pulse Control met tv-apps, ruimtekleur en KNX-thermostaat.",
+  "SHA256": "d51fdf4063d63a892f87cf00965b72110c834d6f6f87b2fb6aab0d2f2e8613fc",
+  "Signature": "9ccacd037f14eb5c80a114acb983d068c2eb60b0e3fec8f3d6bce6d981e1b5075c28adf5e93da845e4dc80a832919827cdb69a596843a068a21e6b949378b30b",
   "Target": "linux-amd64",
-  "Version": "0.8.56"
+  "Version": "0.8.57"
 }
