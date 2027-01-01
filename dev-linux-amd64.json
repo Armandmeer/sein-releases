@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.55. Pulse Control met dimwaarde herstellen en LG inschakelen via apps.",
-  "SHA256": "aa17611dac9ccfb94b00366f9433a9c2d99e13b32817606a5d9b99ef70d958de",
-  "Signature": "655aed68b9f66408fbf086abb2e2e08f8e7e63bca5b5e292464d877d97a79542a7688253c4cb582a45f2a00d235e2e3379ff0fc5e4c329b9e0e8a5295b8fb304",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.56. Pulse Control met actieve ruimten in de navigatie.",
+  "SHA256": "bbb4f59bebae3e3aafb16c52944aced9d6ee4aef6c12441cbf523621b529972c",
+  "Signature": "aeef6dfa517613bb8e65d465c8285000dca44cf2b6704df7d6c99e896356c53d9fd5c18a637917942dc21198d8d97ebe3f3ec388948e62bb48be9b164a960b03",
   "Target": "linux-amd64",
-  "Version": "0.8.55"
+  "Version": "0.8.56"
 }
