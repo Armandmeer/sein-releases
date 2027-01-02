@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.68. Uniforme desktopkaarten, instelbare ventilatiestanden en directe toegang tot één toepassing.",
-  "SHA256": "ceb205b8d4c139b17977ee9da482bda1fadc8183e499342a0901dca830aa7b30",
-  "Signature": "dbb9afeab3e0daabc93d94fc8f3c603deed9a7dbe513ab78a0f5b0dbb44f8bc6b4e8891f1e018c82a2df440b60dda9998cca9dc3b30f0e5bec5de077e1230208",
+  "Notes": "Pulse Control: Structuur met inklapbare verdiepingen en apparaten voor het overzicht of alle ruimtes.",
+  "SHA256": "0e8e41bb64207f03551ea1166568a7908995b2a97ad313c35803d9adaf93f3f7",
+  "Signature": "85fd9ad2dc3989704557bdcc4a2c1c90ab382eff25d1349a6e44663bf20ff962e684c90562c88302eb4cd9f21316c81f230f3f938ff5da7b84a1f2731845340c",
   "Target": "linux-amd64",
-  "Version": "0.8.68"
+  "Version": "0.8.69"
 }
