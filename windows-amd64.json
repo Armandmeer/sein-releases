@@ -1,7 +1,7 @@
 {
-  "Notes": "Pulse Control: uitgeklapte beveiligingskaarten volgen het formaat van klimaatkaarten.",
-  "SHA256": "b6f38a430d5b821880425a31728bc63ed6f5e7a12c3673d4cf33f32f0c8b6c72",
-  "Signature": "be2576dcc041cd365ce9dcfbc06760ea841aa3a348dce6ea389436f825aa0055bd1ef673efff8c4505d058aad2deea67f179b48b4919fd4b03e7692ebec87302",
+  "Notes": "Pulse Control: Structuur met ruimtenavigatie, zoeken en een apart apparatenpaneel.",
+  "SHA256": "0cb69ef8807c3ca82352abdd7a3416dfe14aa1901da63e3c2ad2410888cf5e7e",
+  "Signature": "46f5e51b28162df3a265971773fe73b0360c84c2ff0b6ba0b126d0a6b49eeb5d86551fc39f39c832be259e72892da542c2ddbe90b248e901c3a16db8ed681908",
   "Target": "windows-amd64",
-  "Version": "0.8.70"
+  "Version": "0.8.71"
 }
