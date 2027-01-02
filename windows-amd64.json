@@ -1,7 +1,7 @@
 {
-  "Notes": "Pulse Control: compacte desktopkaarten voor verlichting en beveiliging. Cloud Server 0.8.66 of hoger voor gedeelde weergave.",
-  "SHA256": "86f14e8339545ec8776eef55a33f012aff95fe8ae9910201fe84863954cc2175",
-  "Signature": "7e195c005be665c5aa56856a439d25055946be83f3e4563afa65614cc6b259bd8e168e765b9f020e20c26bd1a3cbc7b130864306796a20e21ba45d2ece916f0b",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.68. Uniforme desktopkaarten, instelbare ventilatiestanden en directe toegang tot één toepassing.",
+  "SHA256": "95f5444b093cb6e708df15bd3263db8ad92bd922571abf284e2e1b688ee63702",
+  "Signature": "329dc3e21ab2b0e28acaf4804f77d00cb101a8823e9de27255903808d295e176592604f7a9ddd82c15ec44d5d1163ef6164372896642d854726ddbe4969ff10c",
   "Target": "windows-amd64",
-  "Version": "0.8.67"
+  "Version": "0.8.68"
 }
