@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.61. Pulse Control met inlogvensters, toepassingstoegang en beheer op afstand.",
-  "SHA256": "be02a688a8d7031d3e50917ec94c58a4e4e5c3b54089e1f0b07fad86320ebf57",
-  "Signature": "415d592b7ad3051935effc79e232400b4c2299e08586b74c88c786b5249d5e1a0a1e93be5c3a4ad4f8c64a4b2f5c9b7d6bd1f1164480700f49612eddb78cbd0d",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.62. Pulse Control met KNX-beveiligingskaart, toepassingskeuze en afzonderlijke rechten voor Monitor en Control.",
+  "SHA256": "f67ad4834b4a52ed5da87a69d1423f563aadd555bc7d2f870b3417c49ec4337d",
+  "Signature": "6414163cbac68ecd9c16427740f82b766b91c1fcc2aa7b8a7db1cbcb6cca2f088bbbcb30ebd30dd9b7179b0e87f54dbb744bea99dbdf4c53a13b82c5bd1fb40b",
   "Target": "linux-amd64",
-  "Version": "0.8.61"
+  "Version": "0.8.62"
 }
