@@ -1,7 +1,7 @@
 {
-  "Notes": "Pulse Control: Structuur met inklapbare verdiepingen en apparaten voor het overzicht of alle ruimtes.",
-  "SHA256": "0e8e41bb64207f03551ea1166568a7908995b2a97ad313c35803d9adaf93f3f7",
-  "Signature": "85fd9ad2dc3989704557bdcc4a2c1c90ab382eff25d1349a6e44663bf20ff962e684c90562c88302eb4cd9f21316c81f230f3f938ff5da7b84a1f2731845340c",
+  "Notes": "Pulse Control: uitgeklapte beveiligingskaarten volgen het formaat van klimaatkaarten.",
+  "SHA256": "20ffe1bf0e39d08677a1c62050fc061948c5e25e8c421fcd80673272751dead3",
+  "Signature": "ed9033d30f89b214a7a92ad2894de916054e471c86ea4dacbd846f80d68e4381bf2d69f3812167e22b4c7efafe807539e5587183ace0b784c53b2b71ecb74209",
   "Target": "linux-amd64",
-  "Version": "0.8.69"
+  "Version": "0.8.70"
 }
