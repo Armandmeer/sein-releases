@@ -1,7 +1,7 @@
 {
-  "Notes": "Pulse Control: Structuur met ruimtenavigatie, zoeken en een apart apparatenpaneel.",
-  "SHA256": "0cb69ef8807c3ca82352abdd7a3416dfe14aa1901da63e3c2ad2410888cf5e7e",
-  "Signature": "46f5e51b28162df3a265971773fe73b0360c84c2ff0b6ba0b126d0a6b49eeb5d86551fc39f39c832be259e72892da542c2ddbe90b248e901c3a16db8ed681908",
+  "Notes": "Pulse Control: kaartvullende beveiligingsbediening met batterij boven de slotstatus.",
+  "SHA256": "c61b39e14f3c94524e533a664f123cd5b65c7547ece327fee0d2e7891d9d882b",
+  "Signature": "ef2135e56f6ca52932b758929faa4f85b6e4989dc652ce7f19aa17016edf434c68d46399b19428e79627ba69f0520e3abc00b3e4fdfb401102c72b55aa6d9b0e",
   "Target": "windows-amd64",
-  "Version": "0.8.71"
+  "Version": "0.8.72"
 }
