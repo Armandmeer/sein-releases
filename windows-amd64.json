@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.66. Monitor en Control leveren hun eigen interface aan het klantdashboard.",
-  "SHA256": "0369c2ec383650bc92696ede44ddc41c4d2dc2914790612df04fafbe90d59669",
-  "Signature": "4ebf052e46fb73c7239adb9aa8d311eb58254323d86e6aeab36216debefdd1337d0d2cce736fa9bbc985708814712809be4b8495a77940d8cd815a17a0bf590a",
+  "Notes": "Pulse Control: compacte desktopkaarten voor verlichting en beveiliging. Cloud Server 0.8.66 of hoger voor gedeelde weergave.",
+  "SHA256": "86f14e8339545ec8776eef55a33f012aff95fe8ae9910201fe84863954cc2175",
+  "Signature": "7e195c005be665c5aa56856a439d25055946be83f3e4563afa65614cc6b259bd8e168e765b9f020e20c26bd1a3cbc7b130864306796a20e21ba45d2ece916f0b",
   "Target": "windows-amd64",
-  "Version": "0.8.66"
+  "Version": "0.8.67"
 }
