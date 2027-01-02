@@ -1,7 +1,7 @@
 {
-  "Notes": "Pulse Control: kaartvullende beveiligingsbediening met batterij boven de slotstatus.",
-  "SHA256": "c61b39e14f3c94524e533a664f123cd5b65c7547ece327fee0d2e7891d9d882b",
-  "Signature": "ef2135e56f6ca52932b758929faa4f85b6e4989dc652ce7f19aa17016edf434c68d46399b19428e79627ba69f0520e3abc00b3e4fdfb401102c72b55aa6d9b0e",
+  "Notes": "Pulse Control: veegbare verdiepingen en ruimtes, laatste beveiligingsactie en ontbrekende KNX-statussen opnieuw uitlezen.",
+  "SHA256": "b009969ec0792453d1cc100c07fbb6cfbd1cbfd8d6b2b189595b41a76c7ceaa1",
+  "Signature": "b58f837b22fa1acf9dce96ba512547a063bb98e1070aa36350dac5503babb696642c3e7e936525d1a073a55455169fcbaf5dd0a2b82ce3ab41d23145d1301701",
   "Target": "windows-amd64",
-  "Version": "0.8.72"
+  "Version": "0.8.73"
 }
