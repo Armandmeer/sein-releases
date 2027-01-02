@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.63. Pulse Control met compactere beveiligingskaart en uniforme kaartkleuren.",
-  "SHA256": "5d5289f056e70601faf69dec906cbdc285565e9c93fe340e06de658fd35dcbe0",
-  "Signature": "1fd9e43609f48db82397f7ea8494e50f3b5d81fe292ea64a5e82e6c58bfb1a286e0be6d8ccccb4f114af44d972fa431548d5dc6e041dc91821442b31f7604a0f",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.64. Pulse Control met duidelijkere slotstatus en snel toevoegen van beveiligingsapparaten.",
+  "SHA256": "6752468f23796f43d71e80158abcae26ebc1f4c51318528407c02c799bb79ef3",
+  "Signature": "d2f89c8b97b04ea4a0a73821933db84b29cd9dd6c3e93c0f7ff958b72d0bfeea2ac0e3a843b0d701590b27c9bbaaddb9737a62e449f33ecd08696e634dba920c",
   "Target": "windows-amd64",
-  "Version": "0.8.63"
+  "Version": "0.8.64"
 }
