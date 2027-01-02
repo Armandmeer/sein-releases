@@ -1,7 +1,7 @@
 {
-  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.65. Pulse Control met losse kaarten en meerdere onderdelen per beveiligingsapparaat.",
-  "SHA256": "ec9128489168424f1709b2c1c558ec0f19c6b8ac86664d09cd6183aaf0447c71",
-  "Signature": "a007835e6c8e52a3078daaef6e34f7bba147961c86b80b05792916327594add162cdd9e8877edb42cbdce37a00586ceb24b21958712a413b898f9a1e89a2b40b",
+  "Notes": "Werk eerst Pulse Cloud Server bij naar 0.8.66. Monitor en Control leveren hun eigen interface aan het klantdashboard.",
+  "SHA256": "e531f257c38d7ae5f634a06f16b8fa9881912fd71899ea9148025773919eb569",
+  "Signature": "6b8b5458f97bcdc11bbf5eeefe34110aca09af4bbf2d2d1de556c1965768d62fc833323e217ae23d6682b97e3c0c9fd463ac8b52a671c35a47cdef08030cb303",
   "Target": "linux-amd64",
-  "Version": "0.8.65"
+  "Version": "0.8.66"
 }
